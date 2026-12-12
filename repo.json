@@ -21,7 +21,7 @@
         "Punchline": "A cute hunt mark scanner",
         "IsHide": false,
         "IsTestingExclusive": false,
-        "DownloadCount": 2347,
+        "DownloadCount": 2393,
         "DownloadLinkInstall": "https://github.com/helpful-fox-senko-san/CatScan/releases/download/CatScan-v0.9.12.6/CatScan-v0.9.12.6.zip",
         "DownloadLinkTesting": "https://github.com/helpful-fox-senko-san/CatScan/releases/download/CatScan-v0.9.12.6/CatScan-v0.9.12.6.zip",
         "DownloadLinkUpdate": "https://github.com/helpful-fox-senko-san/CatScan/releases/download/CatScan-v0.9.12.6/CatScan-v0.9.12.6.zip"
@@ -47,7 +47,7 @@
         "DownloadLinkInstall": "https://github.com/senko-forks/OopsAllNaked/releases/download/OopsAllNaked-v2.0.2.10/OopsAllNaked-v2.0.2.10.zip",
         "DownloadLinkTesting": "https://github.com/senko-forks/OopsAllNaked/releases/download/OopsAllNaked-v2.0.2.10/OopsAllNaked-v2.0.2.10.zip",
         "DownloadLinkUpdate": "https://github.com/senko-forks/OopsAllNaked/releases/download/OopsAllNaked-v2.0.2.10/OopsAllNaked-v2.0.2.10.zip",
-        "DownloadCount": 591
+        "DownloadCount": 593
     },
     {
         "Author": "a cat",
@@ -145,7 +145,7 @@
         "Punchline": "Hunt notifications via Faloop!",
         "IsHide": false,
         "IsTestingExclusive": false,
-        "DownloadCount": 63,
+        "DownloadCount": 67,
         "DownloadLinkInstall": "https://github.com/helpful-fox-senko-san/Falooping/releases/download/Falooping-v0.0.0.3/Falooping-v0.0.0.3.zip",
         "DownloadLinkTesting": "https://github.com/helpful-fox-senko-san/Falooping/releases/download/Falooping-v0.0.0.3/Falooping-v0.0.0.3.zip",
         "DownloadLinkUpdate": "https://github.com/helpful-fox-senko-san/Falooping/releases/download/Falooping-v0.0.0.3/Falooping-v0.0.0.3.zip"
@@ -200,7 +200,7 @@
         "Punchline": "Grab, slap, hold hands and leash characters - with your own hands, synced with your pairs (18+)",
         "IsHide": false,
         "IsTestingExclusive": false,
-        "DownloadCount": 83,
+        "DownloadCount": 159,
         "DownloadLinkInstall": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1029/SlappyGrabby-v0.1.1029.zip",
         "DownloadLinkTesting": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1029/SlappyGrabby-v0.1.1029.zip",
         "DownloadLinkUpdate": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1029/SlappyGrabby-v0.1.1029.zip"
