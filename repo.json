@@ -21,7 +21,7 @@
         "Punchline": "A cute hunt mark scanner",
         "IsHide": false,
         "IsTestingExclusive": false,
-        "DownloadCount": 2427,
+        "DownloadCount": 2430,
         "DownloadLinkInstall": "https://github.com/helpful-fox-senko-san/CatScan/releases/download/CatScan-v0.9.12.6/CatScan-v0.9.12.6.zip",
         "DownloadLinkTesting": "https://github.com/helpful-fox-senko-san/CatScan/releases/download/CatScan-v0.9.12.6/CatScan-v0.9.12.6.zip",
         "DownloadLinkUpdate": "https://github.com/helpful-fox-senko-san/CatScan/releases/download/CatScan-v0.9.12.6/CatScan-v0.9.12.6.zip"
@@ -47,7 +47,7 @@
         "DownloadLinkInstall": "https://github.com/senko-forks/OopsAllNaked/releases/download/OopsAllNaked-v2.0.2.10/OopsAllNaked-v2.0.2.10.zip",
         "DownloadLinkTesting": "https://github.com/senko-forks/OopsAllNaked/releases/download/OopsAllNaked-v2.0.2.10/OopsAllNaked-v2.0.2.10.zip",
         "DownloadLinkUpdate": "https://github.com/senko-forks/OopsAllNaked/releases/download/OopsAllNaked-v2.0.2.10/OopsAllNaked-v2.0.2.10.zip",
-        "DownloadCount": 621
+        "DownloadCount": 624
     },
     {
         "Author": "a cat",
@@ -73,7 +73,7 @@
         "DownloadLinkInstall": "https://github.com/helpful-fox-senko-san/PalaceBuddy/releases/download/PalaceBuddy-v0.0.4.0/PalaceBuddy-v0.0.4.0.zip",
         "DownloadLinkTesting": "https://github.com/helpful-fox-senko-san/PalaceBuddy/releases/download/PalaceBuddy-v0.0.4.0/PalaceBuddy-v0.0.4.0.zip",
         "DownloadLinkUpdate": "https://github.com/helpful-fox-senko-san/PalaceBuddy/releases/download/PalaceBuddy-v0.0.4.0/PalaceBuddy-v0.0.4.0.zip",
-        "DownloadCount": 862
+        "DownloadCount": 863
     },
     {
         "Author": "a cat",
@@ -91,7 +91,7 @@
         "Punchline": "Turbo hotbar buttons.",
         "IsHide": false,
         "IsTestingExclusive": false,
-        "DownloadCount": 119,
+        "DownloadCount": 120,
         "DownloadLinkInstall": "https://github.com/helpful-fox-senko-san/OnlyTurbo/releases/download/OnlyTurbo-v0.0.0.4/OnlyTurbo-v0.0.0.4.zip",
         "DownloadLinkTesting": "https://github.com/helpful-fox-senko-san/OnlyTurbo/releases/download/OnlyTurbo-v0.0.0.4/OnlyTurbo-v0.0.0.4.zip",
         "DownloadLinkUpdate": "https://github.com/helpful-fox-senko-san/OnlyTurbo/releases/download/OnlyTurbo-v0.0.0.4/OnlyTurbo-v0.0.0.4.zip"
@@ -121,7 +121,7 @@
         "Punchline": "Customized version of Visibility plugin.",
         "IsHide": false,
         "IsTestingExclusive": false,
-        "DownloadCount": 236,
+        "DownloadCount": 238,
         "DownloadLinkInstall": "https://github.com/senko-forks/LopVisibility/releases/download/LopVisibility-v1.1.10.0/LopVisibility-v1.1.10.0.zip",
         "DownloadLinkTesting": "https://github.com/senko-forks/LopVisibility/releases/download/LopVisibility-v1.1.10.0/LopVisibility-v1.1.10.0.zip",
         "DownloadLinkUpdate": "https://github.com/senko-forks/LopVisibility/releases/download/LopVisibility-v1.1.10.0/LopVisibility-v1.1.10.0.zip"
@@ -145,7 +145,7 @@
         "Punchline": "Hunt notifications via Faloop!",
         "IsHide": false,
         "IsTestingExclusive": false,
-        "DownloadCount": 87,
+        "DownloadCount": 88,
         "DownloadLinkInstall": "https://github.com/helpful-fox-senko-san/Falooping/releases/download/Falooping-v0.0.0.3/Falooping-v0.0.0.3.zip",
         "DownloadLinkTesting": "https://github.com/helpful-fox-senko-san/Falooping/releases/download/Falooping-v0.0.0.3/Falooping-v0.0.0.3.zip",
         "DownloadLinkUpdate": "https://github.com/helpful-fox-senko-san/Falooping/releases/download/Falooping-v0.0.0.3/Falooping-v0.0.0.3.zip"
@@ -172,7 +172,7 @@
         "Punchline": "Convenient one-click phantom job switching",
         "IsHide": false,
         "IsTestingExclusive": false,
-        "DownloadCount": 67,
+        "DownloadCount": 68,
         "DownloadLinkInstall": "https://github.com/helpful-fox-senko-san/PhantomJobSwitcher/releases/download/PhantomJobSwitcher-v1.0.2.0/PhantomJobSwitcher-v1.0.2.0.zip",
         "DownloadLinkTesting": "https://github.com/helpful-fox-senko-san/PhantomJobSwitcher/releases/download/PhantomJobSwitcher-v1.0.2.0/PhantomJobSwitcher-v1.0.2.0.zip",
         "DownloadLinkUpdate": "https://github.com/helpful-fox-senko-san/PhantomJobSwitcher/releases/download/PhantomJobSwitcher-v1.0.2.0/PhantomJobSwitcher-v1.0.2.0.zip"
@@ -181,7 +181,7 @@
         "Author": "CandyApple",
         "Name": "Anti-Racist Slappy & Grabby",
         "InternalName": "SlappyGrabby",
-        "AssemblyVersion": "0.1.1746.0",
+        "AssemblyVersion": "0.1.1824.0",
         "Description": "18+ only.\n\nHold your grab key (Alt) and click a character's body: a quick click slaps, holding grabs and pulls - your character reaches out with a hand, and it all jiggles back when you let go.\n\n- Group grab (Ctrl): both cheeks or both breasts at once.\n- Hand lock (L): your hands keep holding after you let go of the mouse.\n- Up / down mirror (.): group grabs move one side up, the other down.\n- Hold someone's hand and walk off: they walk with you, NPCs included.\n- Leashes (/slappy leash): leashes, chains, retractables, handcuffs and more - on NPCs, your own minion, or pairs who accept.\n\nSync: pair with friends using sync codes and you see each other's grabs and leashes. Holding hands, you really walk together - whoever moves last leads. Pairs are asked first before hand holding or being leashed, unless you chose to always allow them.\n\nSettings: /slappy",
         "ApplicableVersion": "any",
         "RepoUrl": "https://github.com/senko-forks/SlappyGrabby",
@@ -200,9 +200,9 @@
         "Punchline": "Grab, slap, hold hands and leash characters - with your own hands, synced with your pairs (18+)",
         "IsHide": false,
         "IsTestingExclusive": false,
-        "DownloadCount": 2488,
-        "DownloadLinkInstall": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1746/SlappyGrabby-v0.1.1746.zip",
-        "DownloadLinkTesting": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1746/SlappyGrabby-v0.1.1746.zip",
-        "DownloadLinkUpdate": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1746/SlappyGrabby-v0.1.1746.zip"
+        "DownloadCount": 2990,
+        "DownloadLinkInstall": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1824/SlappyGrabby-v0.1.1824.zip",
+        "DownloadLinkTesting": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1824/SlappyGrabby-v0.1.1824.zip",
+        "DownloadLinkUpdate": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.1.1824/SlappyGrabby-v0.1.1824.zip"
     }
 ]
