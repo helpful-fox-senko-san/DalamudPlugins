@@ -21,7 +21,7 @@
         "Punchline": "A cute hunt mark scanner",
         "IsHide": false,
         "IsTestingExclusive": false,
-        "DownloadCount": 2431,
+        "DownloadCount": 2461,
         "DownloadLinkInstall": "https://github.com/helpful-fox-senko-san/CatScan/releases/download/CatScan-v0.9.12.6/CatScan-v0.9.12.6.zip",
         "DownloadLinkTesting": "https://github.com/helpful-fox-senko-san/CatScan/releases/download/CatScan-v0.9.12.6/CatScan-v0.9.12.6.zip",
         "DownloadLinkUpdate": "https://github.com/helpful-fox-senko-san/CatScan/releases/download/CatScan-v0.9.12.6/CatScan-v0.9.12.6.zip"
@@ -47,7 +47,7 @@
         "DownloadLinkInstall": "https://github.com/senko-forks/OopsAllNaked/releases/download/OopsAllNaked-v2.0.2.10/OopsAllNaked-v2.0.2.10.zip",
         "DownloadLinkTesting": "https://github.com/senko-forks/OopsAllNaked/releases/download/OopsAllNaked-v2.0.2.10/OopsAllNaked-v2.0.2.10.zip",
         "DownloadLinkUpdate": "https://github.com/senko-forks/OopsAllNaked/releases/download/OopsAllNaked-v2.0.2.10/OopsAllNaked-v2.0.2.10.zip",
-        "DownloadCount": 626
+        "DownloadCount": 672
     },
     {
         "Author": "a cat",
@@ -73,7 +73,7 @@
         "DownloadLinkInstall": "https://github.com/helpful-fox-senko-san/PalaceBuddy/releases/download/PalaceBuddy-v0.0.4.0/PalaceBuddy-v0.0.4.0.zip",
         "DownloadLinkTesting": "https://github.com/helpful-fox-senko-san/PalaceBuddy/releases/download/PalaceBuddy-v0.0.4.0/PalaceBuddy-v0.0.4.0.zip",
         "DownloadLinkUpdate": "https://github.com/helpful-fox-senko-san/PalaceBuddy/releases/download/PalaceBuddy-v0.0.4.0/PalaceBuddy-v0.0.4.0.zip",
-        "DownloadCount": 864
+        "DownloadCount": 888
     },
     {
         "Author": "a cat",
@@ -91,7 +91,7 @@
         "Punchline": "Turbo hotbar buttons.",
         "IsHide": false,
         "IsTestingExclusive": false,
-        "DownloadCount": 121,
+        "DownloadCount": 139,
         "DownloadLinkInstall": "https://github.com/helpful-fox-senko-san/OnlyTurbo/releases/download/OnlyTurbo-v0.0.0.4/OnlyTurbo-v0.0.0.4.zip",
         "DownloadLinkTesting": "https://github.com/helpful-fox-senko-san/OnlyTurbo/releases/download/OnlyTurbo-v0.0.0.4/OnlyTurbo-v0.0.0.4.zip",
         "DownloadLinkUpdate": "https://github.com/helpful-fox-senko-san/OnlyTurbo/releases/download/OnlyTurbo-v0.0.0.4/OnlyTurbo-v0.0.0.4.zip"
@@ -121,7 +121,7 @@
         "Punchline": "Customized version of Visibility plugin.",
         "IsHide": false,
         "IsTestingExclusive": false,
-        "DownloadCount": 240,
+        "DownloadCount": 261,
         "DownloadLinkInstall": "https://github.com/senko-forks/LopVisibility/releases/download/LopVisibility-v1.1.10.0/LopVisibility-v1.1.10.0.zip",
         "DownloadLinkTesting": "https://github.com/senko-forks/LopVisibility/releases/download/LopVisibility-v1.1.10.0/LopVisibility-v1.1.10.0.zip",
         "DownloadLinkUpdate": "https://github.com/senko-forks/LopVisibility/releases/download/LopVisibility-v1.1.10.0/LopVisibility-v1.1.10.0.zip"
@@ -145,7 +145,7 @@
         "Punchline": "Hunt notifications via Faloop!",
         "IsHide": false,
         "IsTestingExclusive": false,
-        "DownloadCount": 89,
+        "DownloadCount": 111,
         "DownloadLinkInstall": "https://github.com/helpful-fox-senko-san/Falooping/releases/download/Falooping-v0.0.0.3/Falooping-v0.0.0.3.zip",
         "DownloadLinkTesting": "https://github.com/helpful-fox-senko-san/Falooping/releases/download/Falooping-v0.0.0.3/Falooping-v0.0.0.3.zip",
         "DownloadLinkUpdate": "https://github.com/helpful-fox-senko-san/Falooping/releases/download/Falooping-v0.0.0.3/Falooping-v0.0.0.3.zip"
@@ -172,7 +172,7 @@
         "Punchline": "Convenient one-click phantom job switching",
         "IsHide": false,
         "IsTestingExclusive": false,
-        "DownloadCount": 69,
+        "DownloadCount": 87,
         "DownloadLinkInstall": "https://github.com/helpful-fox-senko-san/PhantomJobSwitcher/releases/download/PhantomJobSwitcher-v1.0.2.0/PhantomJobSwitcher-v1.0.2.0.zip",
         "DownloadLinkTesting": "https://github.com/helpful-fox-senko-san/PhantomJobSwitcher/releases/download/PhantomJobSwitcher-v1.0.2.0/PhantomJobSwitcher-v1.0.2.0.zip",
         "DownloadLinkUpdate": "https://github.com/helpful-fox-senko-san/PhantomJobSwitcher/releases/download/PhantomJobSwitcher-v1.0.2.0/PhantomJobSwitcher-v1.0.2.0.zip"
@@ -200,9 +200,33 @@
         "Punchline": "Grab, slap, hold hands and leash characters - with your own hands, synced with your pairs (18+)",
         "IsHide": false,
         "IsTestingExclusive": false,
-        "DownloadCount": 3389,
+        "DownloadCount": 5422,
         "DownloadLinkInstall": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.2.25.0/SlappyGrabby-v0.2.25.0.zip",
         "DownloadLinkTesting": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.2.25.0/SlappyGrabby-v0.2.25.0.zip",
         "DownloadLinkUpdate": "https://github.com/senko-forks/SlappyGrabby/releases/download/SlappyGrabby-v0.2.25.0/SlappyGrabby-v0.2.25.0.zip"
+    },
+    {
+        "Author": "Luci",
+        "Name": "Anti-Racist Plappy",
+        "InternalName": "AntiRacistPlappy",
+        "AssemblyVersion": "1.1.2.0",
+        "Description": "Finds the partner animations in your Penumbra mods, shows them with previews, favourites and categories, and plays one on you and your partners: lined up and in time.",
+        "ApplicableVersion": "any",
+        "RepoUrl": "https://github.com/senko-forks/Plappy",
+        "Tags": [
+          "animation",
+          "emote",
+          "partner",
+          "pair"
+        ],
+        "DalamudApiLevel": 15,
+        "LoadPriority": 0,
+        "IconUrl": "https://raw.githubusercontent.com/senko-forks/Plappy/main/Plappy/images/icon.png",
+        "Punchline": "A library of partner animations that plays them on everyone taking part.",
+        "IsHide": false,
+        "IsTestingExclusive": false,
+        "DownloadLinkInstall": "https://github.com/senko-forks/Plappy/releases/download/AntiRacistPlappy-v1.1.2/AntiRacistPlappy-v1.1.2.zip",
+        "DownloadLinkTesting": "https://github.com/senko-forks/Plappy/releases/download/AntiRacistPlappy-v1.1.2/AntiRacistPlappy-v1.1.2.zip",
+        "DownloadLinkUpdate": "https://github.com/senko-forks/Plappy/releases/download/AntiRacistPlappy-v1.1.2/AntiRacistPlappy-v1.1.2.zip"
     }
 ]
