@@ -209,7 +209,7 @@
         "Author": "Luci",
         "Name": "Anti-Racist Plappy",
         "InternalName": "AntiRacistPlappy",
-        "AssemblyVersion": "1.1.2.0",
+        "AssemblyVersion": "1.1.2.1",
         "Description": "Finds the partner animations in your Penumbra mods, shows them with previews, favourites and categories, and plays one on you and your partners: lined up and in time.",
         "ApplicableVersion": "any",
         "RepoUrl": "https://github.com/senko-forks/Plappy",
@@ -225,8 +225,9 @@
         "Punchline": "A library of partner animations that plays them on everyone taking part.",
         "IsHide": false,
         "IsTestingExclusive": false,
-        "DownloadLinkInstall": "https://github.com/senko-forks/Plappy/releases/download/AntiRacistPlappy-v1.1.2/AntiRacistPlappy-v1.1.2.zip",
-        "DownloadLinkTesting": "https://github.com/senko-forks/Plappy/releases/download/AntiRacistPlappy-v1.1.2/AntiRacistPlappy-v1.1.2.zip",
-        "DownloadLinkUpdate": "https://github.com/senko-forks/Plappy/releases/download/AntiRacistPlappy-v1.1.2/AntiRacistPlappy-v1.1.2.zip"
+        "DownloadCount": 7,
+        "DownloadLinkInstall": "https://github.com/senko-forks/Plappy/releases/download/AntiRacistPlappy-v1.1.2.1/AntiRacistPlappy-v1.1.2.1.zip",
+        "DownloadLinkTesting": "https://github.com/senko-forks/Plappy/releases/download/AntiRacistPlappy-v1.1.2.1/AntiRacistPlappy-v1.1.2.1.zip",
+        "DownloadLinkUpdate": "https://github.com/senko-forks/Plappy/releases/download/AntiRacistPlappy-v1.1.2.1/AntiRacistPlappy-v1.1.2.1.zip"
     }
 ]
